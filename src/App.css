@@ -1,0 +1,14 @@
+.app {
+  font-family: Arial, sans-serif;
+  padding: 1.5rem;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.results {
+  margin-top: 1rem;
+  line-height: 1.6;
+}

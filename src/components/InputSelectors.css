@@ -1,0 +1,10 @@
+.selectors {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.selectors select {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
